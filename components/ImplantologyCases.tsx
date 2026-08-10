@@ -42,7 +42,7 @@ const ImplantologyCases: React.FC = () => {
           <div className="relative group">
             <div className="relative z-10 rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-xl border-[6px] md:border-[8px] border-white h-[480px] md:h-[600px]">
               <video
-                src="/videos/implant-case-1.mp4"
+                src="https://cdn.builder.io/o/assets%2Fb00b4e370c7a435587fe58207b6daa86%2F37e19ef3870b460191ba54963578a0c7?alt=media&token=a58eee18-6b73-4d44-9ab7-712fd494556e&apiKey=b00b4e370c7a435587fe58207b6daa86"
                 controls
                 className="w-full h-full object-contain bg-black"
               />
@@ -59,7 +59,7 @@ const ImplantologyCases: React.FC = () => {
           <div className="relative group">
             <div className="relative z-10 rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-xl border-[6px] md:border-[8px] border-white h-[480px] md:h-[600px]">
               <video
-                src="/videos/implant-case-2.mp4"
+                src="https://cdn.builder.io/o/assets%2Fb00b4e370c7a435587fe58207b6daa86%2F5162dc407ef5472291d9ebe872d6d143?alt=media&token=1ab3f98c-1f4d-4fb2-a669-9e305cee1ead&apiKey=b00b4e370c7a435587fe58207b6daa86"
                 controls
                 className="w-full h-full object-contain bg-black"
               />
@@ -76,7 +76,7 @@ const ImplantologyCases: React.FC = () => {
           <div className="relative group md:col-span-2 lg:col-span-1">
             <div className="relative z-10 rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-xl border-[6px] md:border-[8px] border-white h-[480px] md:h-[600px]">
               <video
-                src="/videos/implant-case-3.mp4"
+                src="https://cdn.builder.io/o/assets%2F9fa28e4ba43741898d22926f7eeb39e4%2Fcfae64a7f5e64b5f8991508085e04289?alt=media&token=e68a3406-a142-4c9b-864e-e7edf1f3118f&apiKey=9fa28e4ba43741898d22926f7eeb39e4"
                 poster="/images/implantology-case-poster.webp"
                 controls
                 className="w-full h-full object-contain bg-black"
@@ -94,7 +94,7 @@ const ImplantologyCases: React.FC = () => {
           <div className="relative group">
             <div className="relative z-10 rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-xl border-[6px] md:border-[8px] border-white h-[480px] md:h-[600px]">
               <video
-                src="/videos/implant-case-4-corona.mp4"
+                src="https://cdn.builder.io/o/assets%2Fd6f1fccefc56426fa1191956342a4c76%2F821ad3e3ea954855872152073b1429d9?alt=media&token=8a280407-8de0-4649-863f-bfe685d4157f&apiKey=d6f1fccefc56426fa1191956342a4c76"
                 controls
                 className="w-full h-full object-contain bg-black"
               />
