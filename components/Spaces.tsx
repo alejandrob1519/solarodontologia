@@ -77,7 +77,7 @@ const Spaces: React.FC = () => {
             <div className="relative w-full h-[60vh] md:h-[80vh] lg:h-[80%] z-0">
                <div className="w-full h-full rounded-[3rem] md:rounded-[5rem] overflow-hidden border-[8px] md:border-[12px] border-white shadow-2xl">
                  <img
-                    src="https://cdn.builder.io/api/v1/image/assets%2Fcaa4196686574b35af9c0a78bbc77914%2F0ac412877a624a069f48230e51185203?format=webp&width=800&height=1200"
+                    src="/images/spaces-main.webp"
                     alt="Clínica El Solar Principal"
                     className="w-full h-full object-cover grayscale-[10%] hover:grayscale-0 transition-all duration-700"
                  />
@@ -97,7 +97,7 @@ const Spaces: React.FC = () => {
             <div className="hidden md:block absolute -top-12 -left-12 lg:-left-20 w-[60%] aspect-square z-20 group">
               <div className="w-full h-full rounded-[3rem] md:rounded-[4rem] overflow-hidden border-[10px] md:border-[15px] border-white shadow-green-glow group-hover:scale-105 transition-transform duration-700">
                 <img
-                  src="https://cdn.builder.io/api/v1/image/assets%2F35e0e75a62d844d7a21b530719ef9b60%2F682fd10a06c24d36aa656fe80ada62eb?format=webp&width=800&height=1200"
+                  src="/images/spaces-confort.webp"
                   alt="Confort"
                   className="w-full h-full object-cover"
                 />
@@ -111,7 +111,7 @@ const Spaces: React.FC = () => {
             <div className="hidden lg:block absolute -bottom-12 -right-12 lg:-right-20 w-[70%] aspect-video z-30 group">
               <div className="w-full h-full rounded-[3rem] md:rounded-[4rem] overflow-hidden border-[10px] md:border-[15px] border-white shadow-orange-glow group-hover:scale-105 transition-transform duration-700">
                 <img
-                  src="https://cdn.builder.io/api/v1/image/assets%2F35e0e75a62d844d7a21b530719ef9b60%2F33b050e61e5341098caafd0e0d4a88d7?format=webp&width=800&height=1200"
+                  src="/images/spaces-tecnologia.webp"
                   alt="Tecnología Dental"
                   className="w-full h-full object-cover"
                 />

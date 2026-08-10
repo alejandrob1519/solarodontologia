@@ -114,7 +114,7 @@ const Technology: React.FC = () => {
             <div className="absolute -inset-4 md:-inset-6 border-[10px] md:border-[15px] border-brand-green/10 rounded-[2.5rem] md:rounded-[4rem] rotate-3 group-hover:rotate-0 transition-all duration-700 hidden sm:block"></div>
             <div className="relative z-10 aspect-[3.5/4] rounded-[2.5rem] md:rounded-[3.5rem] overflow-hidden shadow-2xl border-[10px] md:border-[15px] border-white">
               <img
-                src="https://cdn.builder.io/api/v1/image/assets%2F35e0e75a62d844d7a21b530719ef9b60%2F6d0c3aa49f734e81b55cf4e85e4c9e9a?format=webp&width=800&height=1200"
+                src="/images/technology-main.webp"
                 alt="Tecnología Dental Avanzada"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
               />

@@ -25,7 +25,7 @@ const Team: React.FC = () => {
               {/* Main Image Container */}
               <div className="relative z-10 aspect-[4/5] rounded-[2.5rem] md:rounded-[4rem] overflow-hidden shadow-2xl border-[8px] md:border-[12px] border-white ring-1 ring-gray-200">
                 <img
-                  src="https://cdn.builder.io/api/v1/image/assets%2F35e0e75a62d844d7a21b530719ef9b60%2F098a4ed8166e4931a60fbc073f466f62"
+                  src="/images/team-main.jpg"
                   alt="Especialistas El Solar"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
                 />
@@ -66,7 +66,7 @@ const Team: React.FC = () => {
                 <div className="absolute top-0 right-0 w-24 md:w-32 h-24 md:h-32 bg-brand-green/5 rounded-full -mr-8 md:-mr-10 -mt-8 md:-mt-10 group-hover:scale-150 transition-transform duration-700"></div>
                 <div className="relative z-10">
                   <div className="flex items-center space-x-2 md:space-x-4 mb-3 md:mb-4">
-                    <img src="https://cdn.builder.io/api/v1/image/assets%2F9fa28e4ba43741898d22926f7eeb39e4%2F4b0e69c63c1c4e90a663d68e02eb476b?format=webp&width=100" alt="Bandera Brasil" className="w-6 md:w-8 h-4 md:h-5 rounded-sm object-cover" />
+                    <img src="/images/team-flag-brasil.webp" alt="Bandera Brasil" className="w-6 md:w-8 h-4 md:h-5 rounded-sm object-cover" />
                     <h4 className="text-brand-green font-display text-lg md:text-xl uppercase tracking-tighter">Brasil</h4>
                   </div>
                   <p className="text-gray-500 font-medium text-sm md:text-lg leading-snug">
@@ -79,7 +79,7 @@ const Team: React.FC = () => {
                 <div className="absolute top-0 right-0 w-24 md:w-32 h-24 md:h-32 bg-brand-orange/5 rounded-full -mr-8 md:-mr-10 -mt-8 md:-mt-10 group-hover:scale-150 transition-transform duration-700"></div>
                 <div className="relative z-10">
                   <div className="flex items-center space-x-2 md:space-x-4 mb-3 md:mb-4">
-                    <img src="https://cdn.builder.io/api/v1/image/assets%2F9fa28e4ba43741898d22926f7eeb39e4%2F4f76bd645602445282e92cd205f8eaac?format=webp&width=100" alt="Bandera Colombia" className="w-6 md:w-8 h-4 md:h-5 rounded-sm object-cover" />
+                    <img src="/images/team-flag-colombia.webp" alt="Bandera Colombia" className="w-6 md:w-8 h-4 md:h-5 rounded-sm object-cover" />
                     <h4 className="text-brand-orange font-display text-lg md:text-xl uppercase tracking-tighter">Colombia</h4>
                   </div>
                   <p className="text-gray-500 font-medium text-sm md:text-lg leading-snug">

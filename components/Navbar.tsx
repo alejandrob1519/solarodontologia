@@ -19,7 +19,7 @@ const Navbar: React.FC = () => {
           <div className="relative">
             <div className="absolute -inset-2 bg-gradient-to-tr from-brand-orange to-brand-green rounded-lg blur-lg opacity-0 group-hover:opacity-40 transition-opacity"></div>
             <div className="relative w-12 h-12 flex items-center justify-center bg-white rounded-lg shadow-md border border-gray-100 overflow-hidden">
-               <img src="https://cdn.builder.io/api/v1/image/assets%2F35e0e75a62d844d7a21b530719ef9b60%2Fccfcca01542244088f92f8f4bbe5cb32?format=webp&width=800&height=1200" alt="El Solar Logo" className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" />
+               <img src="/images/logo.webp" alt="El Solar Logo" className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" />
             </div>
           </div>
           <div className="flex flex-col">

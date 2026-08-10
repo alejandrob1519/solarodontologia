@@ -19,7 +19,7 @@ const ContactFooter: React.FC = () => {
             {/* Logo Re-imagined for Footer */}
             <a href="https://wa.me/51940491201?text=Hola%20El%20Solar.%20Estoy%20interesado%20en%20conocer%20más%20sobre%20sus%20servicios%20dentales." target="_blank" rel="noopener noreferrer" className="flex items-center space-x-3 md:space-x-6 cursor-pointer group">
               <div className="w-16 md:w-24 h-16 md:h-24 bg-white rounded-xl md:rounded-2xl shadow-xl flex items-center justify-center border-2 border-gray-100 overflow-hidden group-hover:scale-110 transition-transform duration-500 flex-shrink-0">
-                <img src="https://cdn.builder.io/api/v1/image/assets%2F35e0e75a62d844d7a21b530719ef9b60%2Fccfcca01542244088f92f8f4bbe5cb32?format=webp&width=800&height=1200" alt="El Solar Logo" className="w-full h-full object-cover" />
+                <img src="/images/logo.webp" alt="El Solar Logo" className="w-full h-full object-cover" />
               </div>
               <div className="flex flex-col">
                 <h2 className="text-2xl md:text-4xl font-display text-gray-900 leading-none tracking-tighter group-hover:text-brand-orange transition-colors">

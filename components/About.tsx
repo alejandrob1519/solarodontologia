@@ -83,22 +83,22 @@ const About: React.FC = () => {
           <div className="grid grid-cols-2 gap-4 md:gap-8 lg:gap-10 relative z-10 p-2 md:p-6">
             {/* Image 1 */}
             <div className="aspect-square rounded-[2.5rem] md:rounded-[4rem] overflow-hidden border-[6px] md:border-[12px] border-white shadow-2xl transform hover:scale-110 transition-transform duration-700 hover:rotate-3 group cursor-pointer relative">
-              <img src="https://cdn.builder.io/api/v1/image/assets%2F35e0e75a62d844d7a21b530719ef9b60%2Fe97e0103c88a449d9644af2c7ae02cb7?format=webp&width=800&height=1200" alt="Clínica" className="w-full h-full object-cover" />
+              <img src="/images/about-clinica.webp" alt="Clínica" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-brand-orange/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             </div>
             {/* Image 2 */}
             <div className="aspect-square rounded-[2.5rem] md:rounded-[4rem] overflow-hidden border-[6px] md:border-[12px] border-white shadow-2xl transform md:translate-y-16 hover:scale-110 transition-transform duration-700 hover:-rotate-3 group cursor-pointer relative">
-              <img src="https://cdn.builder.io/api/v1/image/assets%2F35e0e75a62d844d7a21b530719ef9b60%2F0a5c40e116c84095a4fb473f27e07601?format=webp&width=800&height=1200" alt="Tecnología" className="w-full h-full object-cover" />
+              <img src="/images/about-tecnologia.webp" alt="Tecnología" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-brand-green/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             </div>
             {/* Image 3 */}
             <div className="aspect-square rounded-[2.5rem] md:rounded-[4rem] overflow-hidden border-[6px] md:border-[12px] border-white shadow-2xl transform md:-translate-y-8 hover:scale-110 transition-transform duration-700 hover:-rotate-3 group cursor-pointer relative">
-              <img src="https://cdn.builder.io/api/v1/image/assets%2Fa21aaf0716cb47fa95d2b3c7aee4a160%2F52a0a536451a40278e628f313e6d0b0e?format=webp&width=800&height=1200" alt="Equipo" className="w-full h-full object-cover" />
+              <img src="/images/about-equipo.webp" alt="Equipo" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-brand-orange/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             </div>
             {/* Image 4 */}
             <div className="aspect-square rounded-[2.5rem] md:rounded-[4rem] overflow-hidden border-[6px] md:border-[12px] border-white shadow-2xl transform md:translate-y-8 hover:scale-110 transition-transform duration-700 hover:rotate-3 group cursor-pointer relative">
-              <img src="https://cdn.builder.io/api/v1/image/assets%2F35e0e75a62d844d7a21b530719ef9b60%2F6bfaf87918b2480ebe223f1c794c8638?format=webp&width=800&height=1200" alt="Sonrisa" className="w-full h-full object-cover" />
+              <img src="/images/about-sonrisa.webp" alt="Sonrisa" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-brand-green/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             </div>
           </div>

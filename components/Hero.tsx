@@ -91,7 +91,7 @@ const Hero: React.FC = () => {
           <div className="relative w-full aspect-[4/5] lg:aspect-[3.5/4] max-w-[280px] sm:max-w-[350px] lg:max-w-[550px] group">
             <div className="relative z-10 w-full h-full rounded-[2rem] sm:rounded-[3rem] lg:rounded-[5rem] overflow-hidden border-[4px] sm:border-[8px] lg:border-[12px] border-white ring-1 ring-brand-green/20">
               <img
-                src="https://cdn.builder.io/api/v1/image/assets%2Fa21aaf0716cb47fa95d2b3c7aee4a160%2Faa9e84d8d6c14d088ca682297490a99c?format=webp&width=800&height=1200"
+                src="/images/hero-main.webp"
                 alt="El Solar Odontología"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
                 style={{ objectPosition: 'center top' }}
